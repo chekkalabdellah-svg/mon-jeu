@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Potion",
+      "effect": "Soigne 20 PV",
+      "price": 300,
+      "usable_in_battle": true
+    },
+    {
+      "id": 2,
+      "name": "Pokéball",
+      "effect": "Permet de capturer un Pokémon",
+      "price": 200,
+      "usable_in_battle": true
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "maps": [
+    {
+      "id": 1,
+      "name": "Bourg Palette",
+      "tileset": "village.png",
+      "width": 32,
+      "height": 32,
+      "events": [
+        { "type": "dialogue", "x": 5, "y": 7, "text": "Bienvenue à Bourg Palette !" }
+      ]
+    }
+  ]
+}
